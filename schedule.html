@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>البرنامج الأسبوعي — جمعية النهضة</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="البرنامج الأسبوعي لجمعية النهضة: أصول الفقه، السيرة، التجويد، العقيدة، النحو، ومصطلح الحديث، مع حلقات تحفيظ القرآن." />
+  <link rel="icon" href="assets/logo.png">
+
+  <!-- الخطوط والستايل العام ديال الموقع -->
+  <link rel="stylesheet" href="styles.css" />
+  <!-- الستايل الخاص بالبرنامج الأسبوعي -->
+  <link rel="stylesheet" href="schedule.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body class="body">
+<a href="#main-content" class="skip-link">تجاوز إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="Home.html" class="logo-block">
+      <div class="logo-circle">
+        <img src="assets/logo.png" class="logo-img" alt="شعار جمعية النهضة" />
+      </div>
+      <div class="logo-text">
+        <span class="logo-title">جمعية النهضة</span>
+        <span class="logo-subtitle">بيوت العلم والقرآن</span>
+      </div>
+    </a>
+
+    <button class="nav-toggle" aria-label="فتح القائمة">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <ul class="nav-list">
+        <li><a href="Home.html" class="nav-link">الرئيسية</a></li>
+        <li><a href="schedule.html" class="nav-link nav-link-active">البرنامج الأسبوعي</a></li>
+        <li><a href="about.html" class="nav-link">من نحن</a></li>
+        <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- HERO مُحسّن مع صور كتب/مخطوطات -->
+  <section class="schedule-hero">
+    <div class="schedule-hero-overlay"></div>
+    <div class="container schedule-hero-content">
+      <div class="schedule-hero-text">
+        <p class="hero-tagline">البرنامج الأسبوعي</p>
+        <h1 class="schedule-title">مجالس العلم في جمعية النهضة</h1>
+        <p class="schedule-subtitle">
+          جميع الدروس تُقام <strong>بعد صلاة العشاء بـ30 دقيقة</strong>،  
+          في جوّ من السكينة والطمأنينة، مع حلقات تحفيظ القرآن طيلة الأسبوع.
+        </p>
+        <ul class="schedule-hero-list">
+          <li>أصول الفقه، السيرة، التجويد، العقيدة، النحو، ومصطلح الحديث.</li>
+          <li>حلقات تحفيظ يومية بين المغرب والعشاء.</li>
+          <li>برنامج صباحي مكثّف في نهاية الأسبوع.</li>
+        </ul>
+      </div>
+
+      <!-- صور صغيرة تعطي الجو الإسلامي -->
+      <div class="schedule-hero-gallery" aria-hidden="true">
+        <figure class="gallery-card">
+          <img src="assets/photos/holy-quran.jpeg" alt="" loading="lazy" />
+        </figure>
+
+        <figure class="gallery-card gallery-card-offset">
+          <img src="assets/photos/hadith-books.jpeg" alt="" loading="lazy" />
+        </figure>
+
+        <figure class="gallery-paper">
+          <img src="assets/photos/old-papers.jpeg" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+    <div class="hero-bottom-border">
+      <div class="hero-border-pattern"></div>
+    </div>
+  </section>
+
+  <!-- GRID ديال الأيام -->
+  <section class="section section-schedule">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">البرنامج الأسبوعي للدروس</h2>
+        <p class="section-subtitle">
+          يمكنكم الاطلاع على تفاصيل كل درس، والتواصل مع المكتب الإداري لتأكيد المواعيد في المواسم والمناسبات.
+        </p>
+      </header>
+
+      <div class="week-grid">
+
+        <!-- الإثنين -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/lfkih.jpg" alt="صورة الشيخ محمد الحسن الشرقاوي" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">الإثنين</span>
+              <span class="day-type">أصول الفقه</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الشيخ محمد الحسن الشرقاوي</p>
+          <p class="day-desc">
+            مدخل منهجي إلى أصول الفقه وقواعد الاستنباط، مع تطبيقات من الواقع المعاصر.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">القاعة الكبرى</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الثلاثاء -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/hrash.jpg" alt="صورة الدكتور عبد الكبير" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">الثلاثاء</span>
+              <span class="day-type">السيرة النبوية</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الدكتور عبد الكبير</p>
+          <p class="day-desc">
+            قراءة تربوية في أحداث السيرة، مع الوقوف على الدروس التربوية والإيمانية للشباب والطلاب.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">قاعة الندوات</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الأربعاء -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/yssfrshd.jpg" alt="صورة الأستاذ يوسف رشيد" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">الأربعاء</span>
+              <span class="day-type">التجويد</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الأستاذ يوسف رشيد</p>
+          <p class="day-desc">
+            شرح أحكام التجويد ومخارج الحروف، مع تلاوة جماعية وتصحيح فردي.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">قاعة التحفيظ</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الخميس -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/lfkih.jpg" alt="صورة الشيخ محمد الحسن الشرقاوي" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">الخميس</span>
+              <span class="day-type">الدرس الأسبوعي المتنوّع</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الشيخ محمد الحسن الشرقاوي</p>
+          <p class="day-desc">
+            لقاء أسبوعي مفتوح في قضايا الإيمان، الأسرة، الشباب، والأسئلة المستجدة.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">القاعة الكبرى</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الجمعة -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/adkrim-homed.jpg" alt="صورة الأستاذ عبد الكريم حمد" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">الجمعة</span>
+              <span class="day-type">العقيدة</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الأستاذ عبد الكريم حمد</p>
+          <p class="day-desc">
+            دروس في العقيدة السليمة، مبنية على الدليل من الكتاب والسنة بفهم سليم.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">الطابق الثاني</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- السبت -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/atifi.jpg" alt="صورة الأستاذ عبد الكريم العاطفي" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">السبت</span>
+              <span class="day-type">اللغة العربية والنحو</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الأستاذ عبد الكريم العاطفي</p>
+          <p class="day-desc">
+            قواعد النحو والصرف بأسلوب تطبيقي، لخدمة فهم القرآن والسنة.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">قاعة اللغة</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- الأحد -->
+        <article class="day-card">
+          <div class="day-top">
+            <div class="day-avatar-wrap">
+              <img src="assets/photos/ms-hmd.jpg" alt="صورة الأستاذ مصطفى حمد" class="day-avatar" loading="lazy" />
+            </div>
+            <div class="day-header">
+              <span class="day-name">الأحد</span>
+              <span class="day-type">مصطلح الحديث</span>
+            </div>
+          </div>
+
+          <p class="day-teacher">الأستاذ مصطفى حمد</p>
+          <p class="day-desc">
+            شرح متن "نخبة الفكر" وبيان قواعد التمييز بين الصحيح والضعيف.
+          </p>
+
+          <div class="day-meta">
+            <span class="time-tag">بعد العشاء + 30 دقيقة</span>
+            <span class="location-tag">قاعة الحديث</span>
+          </div>
+
+          <div class="day-bottom">
+            <div class="day-actions">
+              <a href="mailto:mohammedsalhi@gmail.com" class="btn btn-outline btn-sm">الاستفسار مباشرة على البريد الإلكتروني</a>
+              <a href="#" id="addToCalendar" class="btn btn-gold btn-sm">أضف إلى التقويم</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- حفظ القرآن -->
+  <section class="section section-quran">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-title">مواقيت حلقات تحفيظ القرآن</h2>
+        <p class="section-subtitle">
+          برنامج منتظم لحفظ كتاب الله، يناسب مختلف الأعمار والمستويات.
+        </p>
+      </header>
+
+      <div class="quran-grid">
+        <article class="quran-card">
+          <div class="day-avatar-wrap">
+              <img src="assets/photos/rashid.jpg" alt="صورة الأستاذ مصطفى حمد" class="day-avatar" loading="lazy" />
+          </div>
+          <div class="quran-badge">يوميًّا</div>
+          <h3 class="quran-title">بين المغرب والعشاء</h3>
+          <p class="quran-teacher">الأستاذ رشيد</p>
+          <p class="quran-text">حفظ ومراجعة، مع متابعة فردية وإسناد للحفّاظ.</p>
+        </article>
+
+        <article class="quran-card">
+          <div class="day-avatar-wrap">
+              <img src="assets/photos/rashid.jpg" alt="صورة الأستاذ مصطفى حمد" class="day-avatar" loading="lazy" />
+          </div>
+          <div class="quran-badge">السبت والأحد</div>
+          <h3 class="quran-title">البرنامج الصباحي 9:00 - 12:00</h3>
+          <p class="quran-teacher">الأستاذ رشيد</p>
+          <p class="quran-text">دورة مكثفة لحفظ أكبر قدر ممكن مع تقوية في التجويد.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-title">جمعية النهضة</h3>
+        <p class="footer-text">
+          فضاء تربوي وعلمي لطلبة القرآن وعلومه، يجمع بين الأصالة والمعاصرة، في جوّ من السكينة والطمأنينة.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="schedule.html">البرنامج الأسبوعي</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل ودعم</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">تابعونا</h3>
+        <ul class="footer-social">
+          <li><a href="https://www.facebook.com/share/175nHZXZ2f/" aria-label="فيسبوك الجمعية">فيسبوك</a></li>
+          <li><a href="https://youtube.com/channel/UCcVb6QmRgsmlABDjmaOwQKQ?si=-uQTOzs_JvZ1ssxY" aria-label="يوتيوب الجمعية">يوتيوب</a></li>
+        </ul>
+        <p class="footer-text footer-small">
+          العنوان: حي النهضة، قلعة السراغنة، المغرب<br />
+          هاتف: 21 43 66 28 06 212+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-bottom-text">
+        © <span id="year-span">2025</span> جمعية النهضة. جميع الحقوق محفوظة.
+      </p>
+    </div>
+  </footer>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>
